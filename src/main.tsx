@@ -35,18 +35,21 @@ function App() {
   return <>
     <a className="skip" href="#main">Skip to content</a>
     <header><div className="shell">
-      <strong>Dev / Portfolio</strong>
+      <strong>RSRN / Portfolio</strong>
       <nav className="row" aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#about">About</a><a href={profile}>GitHub</a>
+        <a href="#projects">Projects</a><a href="#about">Skills</a><a href="#contact">Contact</a><a href={profile}>GitHub</a>
       </nav>
     </div></header>
     <main id="main">
-      <section className="hero">
-        <p className="tag">Developer portfolio / 01</p>
-        <h1>Small tools. Clear ideas.</h1>
-        <p className="lede">A collection of web and command-line projects. Browse the projects and explore the public source links.</p>
-        <a href="#projects">Explore projects ↓</a>
-      </section>
+      <section className="hero personal-hero"><div><p className="tag">B.Tech · Year 2 · Semester 2</p>
+        <h1>RAAVI SRI RAM NIKHIL</h1><p className="role">Full-Stack Developer Intern</p>
+        <p className="lede">I’m a second-year B.Tech student in my second semester. I enjoy building websites and learning how the frontend and backend work together.</p>
+        <div className="hero-actions"><a href="#projects">View projects</a><a href="#contact">Get in touch</a></div></div>
+        <div className="monogram" aria-hidden="true"><span>RSRN</span><small>DEVELOPER PORTFOLIO</small></div></section>
+      <section className="panel featured" aria-labelledby="featured-title"><div>
+        <p className="tag">Current project</p><h2 id="featured-title">ZypoStore</h2>
+        <p>A digital marketplace for discovering and buying games.</p>
+      </div><span className="project-status">In progress</span></section>
       <section id="projects" aria-labelledby="projects-title">
         <h2 id="projects-title">Selected projects</h2>
         <div className="row" aria-label="Filter projects">
@@ -60,12 +63,13 @@ function App() {
           </article>)}
         </div>
       </section>
-      <section id="about" className="panel">
-        <h2>About this portfolio</h2>
-        <p>These projects demonstrate responsive interfaces, API integration, browser storage, and command-line programming.</p>
-        <a href={profile}>View GitHub profile</a>
-      </section>
-      <footer>Developer portfolio · Built with React, TypeScript, and Vite</footer>
+      <section id="about" className="panel"><p className="tag">Skills</p><h2>Foundations</h2>
+        <p>Languages and web fundamentals I’m learning and practicing.</p>
+        <ul className="skill-list" aria-label="Foundational skills"><li>HTML</li><li>CSS</li><li>Java</li><li>Python</li><li>C</li><li>C++</li></ul></section>
+      <section id="contact" className="panel"><p className="tag">Contact</p><h2>Find me online</h2>
+        <p><a href="mailto:sriramnikhil833@gmail.com">sriramnikhil833@gmail.com</a></p>
+        <div className="profile-links" aria-label="Profile links"><a href="https://github.com/25A31A43I8">GitHub</a><a href="https://in.linkedin.com/in/sri-ram-nikhil-7172a9392">LinkedIn</a><a href="https://www.hackerrank.com/profile/25A31A43I8">HackerRank</a><a href="https://leetcode.com/u/25A31A43I8/">LeetCode</a></div></section>
+      <footer>RAAVI SRI RAM NIKHIL · Built with React, TypeScript, and Vite</footer>
     </main>
   </>;
 }
