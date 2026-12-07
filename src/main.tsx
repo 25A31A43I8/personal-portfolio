@@ -45,7 +45,7 @@ function App() {
         <h1>RAAVI SRI RAM NIKHIL</h1><p className="role">Full-Stack Developer Intern</p>
         <p className="lede">I’m a second-year B.Tech student in my second semester. I enjoy building websites and learning how the frontend and backend work together.</p>
         <div className="hero-actions"><a href="#projects">View projects</a><a href="#contact">Get in touch</a></div></div>
-        <div className="monogram" aria-hidden="true"><span>RSRN</span><small>DEVELOPER PORTFOLIO</small></div></section>
+        <figure className="profile-portrait"><img src={`${import.meta.env.BASE_URL}portfolio-portrait.webp`} alt="Portrait of Raavi Sri Ram Nikhil" width="768" height="768" fetchPriority="high" /></figure></section>
       <section className="panel featured" aria-labelledby="featured-title"><div>
         <p className="tag">Current project</p><h2 id="featured-title">ZypoStore</h2>
         <p>A digital marketplace for discovering and buying games.</p>

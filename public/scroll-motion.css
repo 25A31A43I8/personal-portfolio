@@ -1,0 +1,15 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transform-origin: center bottom;
+    transition: opacity 430ms ease-out, transform 570ms cubic-bezier(.2,.7,.2,1);
+  }
+  [data-reveal="pending"]:not(:focus-within) {
+    opacity: 0;
+    transform: perspective(850px) translateY(22px) rotateX(7deg);
+  }
+  [data-reveal="visible"], [data-reveal]:focus-within {
+    opacity: 1;
+    transform: none;
+  }
+  [data-reveal]:focus-within { transition: none; }
+}

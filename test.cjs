@@ -31,3 +31,29 @@ test('initial and clickable portfolio filters synchronize cards, pressed state, 
   buttons[1].click();
   assert.deepEqual(cards.map(c=>c.hidden),[false,false,true,true]);
 });
+
+test('scroll motion reveals only below-fold cards and respects reduced motion', () => {
+  const motion = fs.readFileSync(path.join(__dirname,'public','scroll-motion.js'),'utf8');
+  const seen = [];
+  const above = {dataset:{},getBoundingClientRect:()=>({top:100})};
+  const below = {dataset:{},getBoundingClientRect:()=>({top:950})};
+  let notify;
+  class Observer {
+    constructor(callback){notify=callback;}
+    observe(element){seen.push(element);}
+    unobserve(){}
+  }
+  const document={querySelectorAll:()=>[above,below],addEventListener(){}};
+  const context = (reduce)=>({
+    document, IntersectionObserver:Observer,
+    window:{innerHeight:800,IntersectionObserver:Observer,matchMedia:()=>({matches:reduce,addEventListener(){}})}
+  });
+  vm.runInNewContext(motion,context(true));
+  assert.equal(seen.length,0);
+  vm.runInNewContext(motion,context(false));
+  assert.equal(above.dataset.reveal,undefined);
+  assert.equal(below.dataset.reveal,'pending');
+  assert.deepEqual(seen,[below]);
+  notify([{target:below,isIntersecting:true}]);
+  assert.equal(below.dataset.reveal,'visible');
+});

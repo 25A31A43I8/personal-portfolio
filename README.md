@@ -29,3 +29,7 @@ npm run build
 ```
 
 The test covers category filtering, the visible project count, and the state announced by the filter controls in the no-build edition. For an interview demo, switch filters and open a public source link from a command-line project card.
+
+## Scroll motion
+
+`public/scroll-motion.js` uses IntersectionObserver to reveal the featured project, project cards, skills, and contact section as they enter the viewport. `public/scroll-motion.css` controls the depth and timing. It respects reduced motion and keeps content readable without the script.
