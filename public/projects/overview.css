@@ -18,3 +18,5 @@ footer{padding:0 0 2.5rem;color:#505563;font-size:.9rem}
 @media(max-width:740px){.layout{grid-template-columns:1fr}.hero{margin-top:1.2rem}.top .wrap{padding:.55rem 0}}
 
 body.blog{--ink:#284131;--wash:#e8f1e6;--accent:#355a3c;--rule:#c7ddc7}
+
+body.jobs{--ink:#56314a;--wash:#f9e8f0;--accent:#743456;--rule:#ead3df}
