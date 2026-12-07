@@ -15,12 +15,15 @@ type Project = {
 };
 
 const projects: Project[] = [
-  {title: 'City Weather', stack: 'JavaScript', category: 'web',
-    description: 'Compare current conditions and a five-day forecast with an offline demo.',
-    href: 'https://25a31a43i8.github.io/web-dev-projects/02-weather/', action: 'Open live Weather App'},
-  {title: 'Study Desk', stack: 'JavaScript', category: 'web',
-    description: 'Plan study tasks and work through 107 coding lessons across eight tracks. Progress stays in your browser.',
-    href: 'https://25a31a43i8.github.io/study-desk/', action: 'Open live Study Desk'},
+  {title: 'Personal Portfolio', stack: 'React · TypeScript', category: 'web',
+    description: 'A single place to see my work and the skills I’m building.',
+    href: './projects/personal-portfolio/', action: 'View project details'},
+  {title: 'City Weather', stack: 'JavaScript · Open-Meteo', category: 'web',
+    description: 'Look up a place in India and see when the weather will change.',
+    href: './projects/city-weather/', action: 'View project details'},
+  {title: 'Study Desk', stack: 'JavaScript · Local storage', category: 'web',
+    description: 'A coding bookshelf with eight textbooks, practice, and a personal study plan.',
+    href: './projects/study-desk/', action: 'View project details'},
   {title: 'Hostel Mess Bill Calculator', stack: 'C++', category: 'cli',
     description: 'Enter your meal counts to calculate the total hostel mess bill at fixed rates.',
     href: profile + '/hostel-mess-management/blob/main/hostel%20mess%20management', action: 'Read C++ source'},
@@ -61,7 +64,7 @@ function App() {
         <div className="grid">
           {visible.map(project => <article className="panel" key={project.title}>
             <p className="tag">{String(projects.indexOf(project) + 1).padStart(2, '0')} / {project.stack}</p>
-            <h3>{project.title}</h3><p>{project.description}</p>{project.href && <a href={project.href}>{project.action}</a>}
+            <h3>{project.action === 'View project details' ? <a className="project-title" href={project.href}>{project.title}</a> : project.title}</h3><p>{project.description}</p>{project.href && <a href={project.href} aria-label={project.action === 'View project details' ? `View ${project.title} project details` : undefined}>{project.action}</a>}
           </article>)}
         </div>
       </section>
