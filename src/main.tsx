@@ -16,7 +16,8 @@ type Project = {
 
 const projects: Project[] = [
   {title: 'City Weather', stack: 'JavaScript', category: 'web',
-    description: 'Compare current conditions and a five-day forecast with an offline demo.'},
+    description: 'Compare current conditions and a five-day forecast with an offline demo.',
+    href: 'https://25a31a43i8.github.io/web-dev-projects/02-weather/', action: 'Open live Weather App'},
   {title: 'Task Desk', stack: 'JavaScript', category: 'web',
     description: 'Organize everyday tasks with filters and persistence in your browser.'},
   {title: 'Hostel Mess Bill Calculator', stack: 'C++', category: 'cli',
