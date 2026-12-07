@@ -16,3 +16,5 @@ figure img{display:block;width:100%;height:auto}figcaption{font-size:.84rem;padd
 .launch{margin:1.5rem 0 2rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem}.actions a{padding:.7rem 1rem;border-radius:.6rem;font-weight:700;border:1px solid var(--accent);text-decoration:none}.primary{color:white;background:var(--ink)}
 footer{padding:0 0 2.5rem;color:#505563;font-size:.9rem}
 @media(max-width:740px){.layout{grid-template-columns:1fr}.hero{margin-top:1.2rem}.top .wrap{padding:.55rem 0}}
+
+body.blog{--ink:#284131;--wash:#e8f1e6;--accent:#355a3c;--rule:#c7ddc7}
